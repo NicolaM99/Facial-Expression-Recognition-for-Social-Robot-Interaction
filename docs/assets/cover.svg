@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Facial Expression Recognition — Computer vision evaluation for social robotics</title>
+  <desc id="svg-desc">Cover banner for Facial Expression Recognition thesis showing a geometric facial mesh.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#0b1120"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <g font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif">
+    <rect x="64" y="105" width="5" height="24" fill="#38bdf8"/>
+    <text x="82" y="124" font-size="18" font-weight="600" letter-spacing="3" fill="#38bdf8">ACADEMIC THESIS · COMPUTER VISION</text>
+    <text x="64" y="208" font-size="60" font-weight="bold" fill="#f1f5f9">Facial Expression</text>
+    <text x="64" y="270" font-size="52" fill="#f1f5f9">Recognition</text>
+    <text x="64" y="324" font-size="23" fill="#cbd5e1">Computer vision evaluation for social robotics</text>
+    <text x="64" y="452" font-size="16" font-weight="500" letter-spacing="2" fill="#94a3b8">NICOLA MASTROMARINO</text>
+  </g>
+  <g transform="translate(1220,135)">
+      <g fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round">
+        <path d="M55 65Q160 -30 265 65L245 170Q160 270 75 170Z" fill="#111827"/>
+        <path d="M55 65L160 115L265 65M75 170L160 115L245 170M100 75H220M115 175H205M160 25V115"/>
+      </g>
+    </g>
+</svg>
